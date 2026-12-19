@@ -7,6 +7,8 @@ Official website for EmpireX Performance Marketing, designed around a bold red a
 - **Project:** Responsive agency website with animated 3D-inspired visuals, service and pricing sections, and team profiles.
 - **Deployment:** Hostinger static hosting
 
+![EmpireX website homepage](public/portfolio/empirex-home.png)
+
 ## Run locally
 
 Requires Node.js 20.9 or newer and npm.
